@@ -18,3 +18,7 @@
 - `npm run lint` — roda o ESLint (`eslint .`)
 - `npm run format` — formata o projeto com o Prettier
 - `npm run format:check` — verifica a formatação sem alterar arquivos
+
+## Git hooks
+
+- O Husky roda o `lint-staged` no pre-commit (`.husky/pre-commit`): só os arquivos em stage passam por `eslint --fix` (JS) e `prettier --write`. A configuração fica na chave `"lint-staged"` do `package.json`. O hook é instalado automaticamente pelo script `prepare` ao rodar `npm install`.
