@@ -30,15 +30,19 @@ export default async function Home() {
       <h1>Em Construção</h1>
       <p>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
-        internet para quem trabalha com tecnologias e precisa consumir
-        conteúdos com valor concreto
+        internet para quem trabalha com tecnologias e precisa consumir conteúdos
+        com valor concreto
       </p>
       <p className="total">
         {total !== null
           ? `${total.toLocaleString("pt-BR")} conteúdos publicados no TabNews`
           : "Não foi possível obter o total de conteúdos publicados agora."}
       </p>
-      <a href="https://www.tabnews.com.br" target="_blank" rel="noopener noreferrer">
+      <a
+        href="https://www.tabnews.com.br"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         Acesse o TabNews oficial
       </a>
     </main>
