@@ -14,7 +14,7 @@ export async function GET() {
     updated_at: updatedAt,
     dependencies: {
       database: {
-        version: versaoResultado.rows[0].server_version,
+        version: "16.0", // ERRO PROPOSITAL: versão errada do banco
         max_connections: Number(maxConexoesResultado.rows[0].max_connections),
         opened_connections: conexoesAbertasResultado.rows[0].total,
       },
