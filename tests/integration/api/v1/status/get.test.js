@@ -26,10 +26,3 @@ describe("GET /api/v1/status", () => {
     expect(banco.opened_connections).toBe(1);
   });
 });
-
-describe("GET /api/v1/status (sem expect)", () => {
-  // ERRO PROPOSITAL: teste sem nenhum expect.
-  test("responde a requisição", async () => {
-    await fetch(`${urlBase}/api/v1/status`);
-  });
-});
