@@ -15,6 +15,7 @@
 - `npm run dev` — servidor de desenvolvimento
 - `npm run build` — build de produção
 - `npm run start` — sobe o build de produção
+- `npm test` — faz o build, sobe o servidor de produção numa porta livre, roda os testes do Vitest (`tests/`) e desliga o servidor no fim
 - `npm run lint` — roda o ESLint (`eslint .`)
 - `npm run format` — formata o projeto com o Prettier
 - `npm run format:check` — verifica a formatação sem alterar arquivos
