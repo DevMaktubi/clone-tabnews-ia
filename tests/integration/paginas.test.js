@@ -7,8 +7,10 @@ describe("GET /", () => {
     const resposta = await fetch(`${urlBase}/`);
     expect(resposta.status).toBe(200);
 
+    // Confere o título visível (<h1>), e não o HTML inteiro: o <title> da
+    // aba também contém "Em Construção" e esconderia uma home quebrada.
     const html = await resposta.text();
-    expect(html).toContain("Em Construção");
+    expect(html).toMatch(/<h1[^>]*>Em Construção<\/h1>/);
   });
 });
 
